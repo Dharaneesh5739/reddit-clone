@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A faithful Reddit home feed clone" />
+    <title>reddit-clone</title>
+    <link rel="stylesheet" href="/src/index.css" />
+    <link rel="stylesheet" href="/src/App.css" />
+  </head>
+  <body>
+    <div id="root">
+      <div class="app-shell">
+        <header class="topbar">
+          <a class="brand" href="#top" aria-label="reddit home"><span class="brand-mark">●</span><span>reddit</span></a>
+          <button class="search-box" type="button" aria-label="Search Reddit"><span class="search-icon">⌕</span><span>Search Reddit</span></button>
+          <nav class="top-actions" aria-label="Account navigation">
+            <button class="icon-button" type="button" aria-label="Chat">◌</button>
+            <button class="icon-button" type="button" aria-label="Notifications">♢</button>
+            <button class="join-button" type="button">Join</button>
+            <button class="profile-button" type="button" aria-expanded="false"><span>R</span><b>⌄</b></button>
+          </nav>
+          <div class="profile-menu" hidden><strong>Welcome back</strong><button type="button">View profile</button><button type="button">Log out</button></div>
+        </header>
+        <div class="page-layout" id="top">
+          <aside class="sidebar">
+            <div class="side-section"><a class="side-link active" href="#feed"><span>⌂</span> Home</a><a class="side-link" href="#popular"><span>↗</span> Popular</a></div>
+            <div class="side-section communities"><p class="side-label">YOUR COMMUNITIES <span>+</span></p><a class="side-link" href="#community"><i class="community-dot orange">r/</i> AskReddit</a><a class="side-link" href="#community"><i class="community-dot blue">r/</i> NoStupidQuestions</a><a class="side-link" href="#community"><i class="community-dot green">r/</i> CozyPlaces</a><a class="side-link muted" href="#all">View all</a></div>
+            <div class="sidebar-footer"><a href="#about">About</a><a href="#help">Help</a><a href="#blog">Blog</a><small>Reddit, Inc. © 2025</small></div>
+          </aside>
+          <main class="feed" id="feed">
+            <div class="feed-heading"><div><p class="eyebrow">Good afternoon, redditor</p><h1>Home</h1></div><button class="create-button" type="button"><span>＋</span> Create post</button></div>
+            <div class="feed-tabs" role="tablist" aria-label="Sort posts"><button class="tab active" type="button" role="tab" aria-selected="true">Best</button><button class="tab" type="button" role="tab" aria-selected="false">Hot</button><button class="tab" type="button" role="tab" aria-selected="false">New</button><button class="tab" type="button" role="tab" aria-selected="false">Top</button><button class="filter-button" type="button" aria-label="Feed settings">☷</button></div>
+            <div class="posts">
+              <article class="post" data-post-id="1"><div class="post-content"><div class="post-meta"><span class="post-avatar avatar-0">C</span><strong>r/CozyPlaces</strong><span>•</span><span>Posted by u/cozycorner</span><span>•</span><span>4 hr. ago</span><button class="more-button" type="button" aria-label="More post options">•••</button></div><h2>This tiny reading nook has everything I need</h2><p class="post-body">A little corner of calm I put together over the weekend. The light in the morning is unreal.</p><img class="post-image" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85" alt="This tiny reading nook has everything I need"><div class="post-actions"><div class="vote-control"><button class="vote up" type="button" data-vote="up" aria-label="Upvote">▲</button><strong data-score="18400">18,400</strong><button class="vote down" type="button" data-vote="down" aria-label="Downvote">▼</button></div><button class="post-action" type="button"><span>□</span> 623 comments</button><button class="post-action save-button" type="button"><span>▱</span> Save</button><button class="post-action share" type="button"><span>↗</span> Share</button></div></div></article>
+              <article class="post" data-post-id="2"><div class="post-content"><div class="post-meta"><span class="post-avatar avatar-1">A</span><strong>r/AskReddit</strong><span>•</span><span>Posted by u/almost_average</span><span>•</span><span>2 hr. ago</span><button class="more-button" type="button" aria-label="More post options">•••</button></div><h2>What is a small thing that instantly makes your day better?</h2><div class="post-actions"><div class="vote-control"><button class="vote up" type="button" data-vote="up" aria-label="Upvote">▲</button><strong data-score="9200">9,200</strong><button class="vote down" type="button" data-vote="down" aria-label="Downvote">▼</button></div><button class="post-action" type="button"><span>□</span> 2,100 comments</button><button class="post-action save-button" type="button"><span>▱</span> Save</button><button class="post-action share" type="button"><span>↗</span> Share</button></div></div></article>
+              <article class="post" data-post-id="3"><div class="post-content"><div class="post-meta"><span class="post-avatar avatar-2">E</span><strong>r/EarthPorn</strong><span>•</span><span>Posted by u/northbound</span><span>•</span><span>8 hr. ago</span><button class="more-button" type="button" aria-label="More post options">•••</button></div><h2>The kind of view that makes you forget to check your phone</h2><img class="post-image" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85" alt="The kind of view that makes you forget to check your phone"><div class="post-actions"><div class="vote-control"><button class="vote up" type="button" data-vote="up" aria-label="Upvote">▲</button><strong data-score="12800">12,800</strong><button class="vote down" type="button" data-vote="down" aria-label="Downvote">▼</button></div><button class="post-action" type="button"><span>□</span> 318 comments</button><button class="post-action save-button" type="button"><span>▱</span> Save</button><button class="post-action share" type="button"><span>↗</span> Share</button></div></div></article>
+            </div>
+          </main>
+          <aside class="right-rail"><section class="about-card"><div class="card-banner"></div><div class="about-inner"><div class="reddit-orb">●</div><h2>Home</h2><p>Your personal Reddit front page. Come here to check in with your favorite communities and discover new ones.</p><button type="button" class="primary-button">Create Community</button><button type="button" class="secondary-button">Browse communities</button></div></section><section class="trending"><p class="side-label">TRENDING TODAY</p><div class="trend-item"><span>01</span><div><strong>r/popular</strong><p>The internet's favorite places</p></div><b>↗</b></div><div class="trend-item"><span>02</span><div><strong>r/technology</strong><p>What's happening in tech</p></div><b>↗</b></div></section></aside>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>
